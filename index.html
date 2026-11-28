@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FitFuel — track workouts, nutrition, hydration and progress. Runs entirely in your browser.">
+  <meta name="theme-color" content="#16a34a">
+  <title>FitFuel</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/training.css">
+  <link rel="stylesheet" href="css/pages/nutrition.css">
+  <link rel="stylesheet" href="css/pages/overview.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#/dashboard"><span class="brand-logo">💪</span>FitFuel</a>
+      <nav id="nav"></nav>
+      <div class="sidebar-footer">
+        Your data stays on this device.<br>
+        Press <span class="kbd">?</span> for shortcuts · © <span id="year"></span> FitFuel
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="btn-icon menu-btn" id="menu-btn" aria-label="Open menu">☰</button>
+        <div class="topbar-title" id="topbar-title">FitFuel</div>
+        <div class="spacer"></div>
+        <button class="btn btn-primary btn-sm" id="quick-btn">＋ Quick add</button>
+        <button class="btn-icon" id="theme-btn" aria-label="Toggle dark mode" title="Toggle theme">🌓</button>
+      </header>
+      <main class="content" id="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <noscript>FitFuel needs JavaScript enabled.</noscript>
+
+  <!-- Core -->
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/ui.js"></script>
+  <script src="js/core/charts.js"></script>
+  <script src="js/core/calc.js"></script>
+  <script src="js/core/router.js"></script>
+
+  <!-- Data -->
+  <script src="js/data/exercises.js"></script>
+  <script src="js/data/programs.js"></script>
+  <script src="js/data/foods.js"></script>
+  <script src="js/data/recipes.js"></script>
+
+  <!-- Pages -->
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/onboarding.js"></script>
+  <script src="js/pages/workouts.js"></script>
+  <script src="js/pages/exercises.js"></script>
+  <script src="js/pages/programs.js"></script>
+  <script src="js/pages/nutrition.js"></script>
+  <script src="js/pages/foods.js"></script>
+  <script src="js/pages/recipes.js"></script>
+  <script src="js/pages/mealplan.js"></script>
+  <script src="js/pages/water.js"></script>
+  <script src="js/pages/progress.js"></script>
+  <script src="js/pages/goals.js"></script>
+  <script src="js/pages/calculators.js"></script>
+  <script src="js/pages/timer.js"></script>
+  <script src="js/pages/settings.js"></script>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
